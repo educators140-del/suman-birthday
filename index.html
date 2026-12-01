@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Suman! 💗 | From Nadia Abbas</title>
+  <meta name="description" content="A magical birthday surprise for Suman on 7 December, created with love by Nadia Abbas." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div class="glow-orb orb-4"></div>
+    <div id="petals-layer" class="particles-layer"></div>
+    <div id="sparkles-layer" class="particles-layer"></div>
+    <div id="butterflies-layer" class="particles-layer"></div>
+  </div>
+
+  <!-- Global Celebration Canvas for Confetti & Sparkle Bursts -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Music Toggle Control (visible after opening) -->
+  <button
+    id="music-toggle"
+    class="music-toggle hidden"
+    type="button"
+    aria-label="Toggle birthday music box melody"
+    aria-pressed="false"
+    title="Toggle Birthday Music Box"
+  >
+    <span class="music-icon" aria-hidden="true">🎵</span>
+    <span class="music-label">Music: Off</span>
+  </button>
+
+  <!-- 1. OPENING SURPRISE SCREEN -->
+  <section id="opening-screen" class="opening-screen" aria-label="Birthday Surprise Envelope">
+    <div class="opening-card glass-card">
+      <div class="opening-sparkles" aria-hidden="true">
+        <span>✨</span><span>🌸</span><span>💗</span><span>✨</span>
+      </div>
+
+      <p class="opening-date-pill">7 December • For Suman</p>
+
+      <!-- Animated Envelope & Gift Surprise -->
+      <div id="envelope-wrapper" class="envelope-wrapper" role="button" tabindex="0" aria-label="Animated birthday envelope">
+        <div class="envelope-glow"></div>
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-letter-preview">
+            <span class="preview-heart">💗</span>
+            <span class="preview-text">For Suman</span>
+          </div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal" aria-hidden="true">
+            <span>💖</span>
+          </div>
+        </div>
+        <div class="floating-mini-hearts" aria-hidden="true">
+          <span class="mini-h mh-1">💗</span>
+          <span class="mini-h mh-2">✨</span>
+          <span class="mini-h mh-3">💜</span>
+          <span class="mini-h mh-4">🌸</span>
+        </div>
+      </div>
+
+      <h1 class="opening-title">A little surprise for someone very special...</h1>
+      <p class="opening-subtitle">Wrapped with warm wishes &amp; endless love from <strong>Nadia Abbas</strong></p>
+
+      <button id="open-surprise-btn" class="btn btn-primary btn-glow" type="button">
+        <span>Open Your Surprise 🎁</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- MAIN BIRTHDAY WEBSITE -->
+  <main id="main-content" class="main-content hidden" aria-hidden="true">
+    <!-- Decorative Fairy Lights Banner -->
+    <div class="fairy-lights" aria-hidden="true">
+      <span class="bulb b-pink"></span>
+      <span class="bulb b-lav"></span>
+      <span class="bulb b-gold"></span>
+      <span class="bulb b-pink"></span>
+      <span class="bulb b-lav"></span>
+      <span class="bulb b-gold"></span>
+      <span class="bulb b-pink"></span>
+      <span class="bulb b-lav"></span>
+      <span class="bulb b-gold"></span>
+      <span class="bulb b-pink"></span>
+      <span class="bulb b-lav"></span>
+    </div>
+
+    <!-- 2. BIRTHDAY HERO SECTION -->
+    <section id="hero" class="section hero-section">
+      <div class="container">
+        <div class="hero-card glass-card reveal">
+          <div class="hero-badge-row">
+            <span class="pill-badge">Happy Birthday, Suman! 💗</span>
+            <span class="pill-badge pill-soft">7 December • From Nadia Abbas</span>
+          </div>
+
+          <h1 class="hero-heading">Happy Birthday, Suman! 🎂</h1>
+          <p class="hero-subtitle">Today is all about you, your smile, and your beautiful heart.</p>
+
+          <!-- Cute Chibi Illustrations: Suman & Nadia Celebrating Together -->
+          <div class="character-stage hero-stage">
+            <div class="character-aura" aria-hidden="true"></div>
+            <div class="character-floating-hearts" aria-hidden="true">
+              <span class="ch-heart h1">💗</span>
+              <span class="ch-heart h2">✨</span>
+              <span class="ch-heart h3">💜</span>
+              <span class="ch-heart h4">🌸</span>
+              <span class="ch-heart h5">💖</span>
+            </div>
+
+            <svg class="chibi-scene chibi-hero" viewBox="0 0 460 290" role="img" aria-label="Cute animated cartoon illustrations of Suman and Nadia celebrating together with flowers and a birthday gift">
+              <defs>
+                <linearGradient id="skinTone1" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffe7dc" />
+                  <stop offset="100%" stop-color="#ffd2c2" />
+                </linearGradient>
+                <linearGradient id="skinTone2" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffe4d6" />
+                  <stop offset="100%" stop-color="#ffcdb9" />
+                </linearGradient>
+                <linearGradient id="sumanHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6b3e4e" />
+                  <stop offset="100%" stop-color="#452434" />
+                </linearGradient>
+                <linearGradient id="nadiaHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4e3768" />
+                  <stop offset="100%" stop-color="#2e1e45" />
+                </linearGradient>
+                <linearGradient id="pinkDress" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffb3d1" />
+                  <stop offset="100%" stop-color="#ff85b7" />
+                </linearGradient>
+                <linearGradient id="lavDress" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#d7baff" />
+                  <stop offset="100%" stop-color="#b188f5" />
+                </linearGradient>
+                <linearGradient id="goldCrown" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ffe89c" />
+                  <stop offset="100%" stop-color="#f7b754" />
+                </linearGradient>
+                <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#9e62a8" flood-opacity="0.2" />
+                </filter>
+              </defs>
+
+              <!-- Soft Ground Glow -->
+              <ellipse cx="155" cy="264" rx="70" ry="12" fill="#e6b8e0" opacity="0.45" />
+              <ellipse cx="305" cy="264" rx="70" ry="12" fill="#d3b8f2" opacity="0.45" />
+
+              <!-- Floating Heart Between Them -->
+              <g class="pulse-center-heart">
+                <path d="M230 108 C230 98 214 95 214 108 C214 119 230 129 230 129 C230 129 246 119 246 108 C246 95 230 98 230 108 Z" fill="#ff7cb8" />
+                <path d="M222 104 a3 3 0 0 1 4 0" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8" />
+              </g>
+
+              <!-- LEFT CHARACTER: SUMAN (Birthday Girl) -->
+              <g class="chibi-bob-left" filter="url(#softShadow)">
+                <!-- Back Hair -->
+                <path d="M102 104 C92 145 96 196 112 208 C126 212 184 212 198 208 C214 196 218 145 208 104 C200 66 110 66 102 104 Z" fill="url(#sumanHair)" />
+                <!-- Legs -->
+                <rect x="135" y="232" width="11" height="24" rx="5.5" fill="url(#skinTone1)" />
+                <rect x="164" y="232" width="11" height="24" rx="5.5" fill="url(#skinTone1)" />
+                <!-- Cute Mary-Jane Shoes -->
+                <ellipse cx="140" cy="257" rx="10" ry="6" fill="#ff7eb6" />
+                <ellipse cx="169" cy="257" rx="10" ry="6" fill="#ff7eb6" />
+
+                <!-- Dress -->
+                <path d="M132 162 L178 162 L198 234 C172 242 138 242 112 234 Z" fill="url(#pinkDress)" />
+                <!-- Dress Frill & Ribbon -->
+                <path d="M112 230 Q126 239 140 230 Q155 239 170 230 Q184 239 198 230" fill="none" stroke="#fff3f8" stroke-width="4" stroke-linecap="round" />
+                <rect x="131" y="176" width="48" height="8" rx="4" fill="#c79cf5" />
+                <circle cx="155" cy="180" r="5" fill="#fff" />
+
+                <!-- Left Arm Waving Happily -->
+                <g class="arm-wave-left">
+                  <path d="M134 168 C114 162 102 146 106 135" stroke="url(#skinTone1)" stroke-width="12" stroke-linecap="round" fill="none" />
+                  <circle cx="106" cy="134" r="7" fill="url(#skinTone1)" />
+                </g>
+                <!-- Right Arm Holding Little Gift Box -->
+                <path d="M176 168 C192 178 196 190 190 198" stroke="url(#skinTone1)" stroke-width="12" stroke-linecap="round" fill="none" />
+                <!-- Mini Gift Box -->
+                <g transform="translate(178, 186)">
+                  <rect x="0" y="6" width="26" height="22" rx="4" fill="#e2c3ff" stroke="#fff" stroke-width="1.5" />
+                  <rect x="-2" y="2" width="30" height="7" rx="3" fill="#ff8ec4" />
+                  <rect x="11" y="2" width="4" height="26" fill="#fff4fa" />
+                  <path d="M13 2 C7 -5 2 0 11 3 M13 2 C19 -5 24 0 15 3" fill="#ff7eb6" />
+                </g>
+
+                <!-- Neck & Head -->
+                <rect x="148" y="148" width="14" height="16" rx="6" fill="url(#skinTone1)" />
+                <ellipse cx="155" cy="112" rx="44" ry="41" fill="url(#skinTone1)" />
+
+                <!-- Rosy Cheeks -->
+                <ellipse cx="128" cy="123" rx="8.5" ry="5" fill="#ff96ba" opacity="0.55" />
+                <ellipse cx="182" cy="123" rx="8.5" ry="5" fill="#ff96ba" opacity="0.55" />
+
+                <!-- Expressive Anime Eyes (with blink animation) -->
+                <g class="eye-blink">
+                  <ellipse cx="137" cy="113" rx="7.5" ry="9.5" fill="#3a1d32" />
+                  <ellipse cx="173" cy="113" rx="7.5" ry="9.5" fill="#3a1d32" />
+                  <circle cx="134.5" cy="109" r="3" fill="#fff" />
+                  <circle cx="170.5" cy="109" r="3" fill="#fff" />
+                  <circle cx="139.5" cy="117" r="1.5" fill="#ffd6eb" />
+                  <circle cx="175.5" cy="117" r="1.5" fill="#ffd6eb" />
+                  <!-- Eyelashes -->
+                  <path d="M128 106 Q137 101 145 106" stroke="#3a1d32" stroke-width="2.2" fill="none" stroke-linecap="round" />
+                  <path d="M165 106 Q173 101 182 106" stroke="#3a1d32" stroke-width="2.2" fill="none" stroke-linecap="round" />
+                </g>
+
+                <!-- Sweet Smile -->
+                <path d="M148 128 Q155 135 162 128" stroke="#c95b7e" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+                <!-- Front Hair & Bangs -->
+                <path d="M110 105 C112 72 198 72 200 105 C190 88 175 84 166 98 C158 83 142 84 134 99 C125 87 116 92 110 105 Z" fill="url(#sumanHair)" />
+                <!-- Side Hair Locks -->
+                <path d="M111 98 C105 125 112 148 121 154 C118 135 118 115 122 102 Z" fill="url(#sumanHair)" />
+                <path d="M199 98 C205 125 198 148 189 154 C192 135 192 115 188 102 Z" fill="url(#sumanHair)" />
+
+                <!-- Birthday Tiara / Crown -->
+                <g transform="translate(137, 52)">
+                  <path d="M2 22 L0 6 L11 13 L18 0 L25 13 L36 6 L34 22 Z" fill="url(#goldCrown)" stroke="#fff7d6" stroke-width="1.5" stroke-linejoin="round" />
+                  <circle cx="18" cy="14" r="3" fill="#ff7eb6" />
+                  <circle cx="8" cy="16" r="2" fill="#d3a8ff" />
+                  <circle cx="28" cy="16" r="2" fill="#d3a8ff" />
+                </g>
+
+                <!-- Name Tag Pill -->
+                <rect x="128" y="268" width="54" height="18" rx="9" fill="#ffffff" opacity="0.88" />
+                <text x="155" y="281" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#b44f86">Suman</text>
+              </g>
+
+              <!-- RIGHT CHARACTER: NADIA (Best Friend) -->
+              <g class="chibi-bob-right" filter="url(#softShadow)">
+                <!-- Long Back Hair -->
+                <path d="M252 102 C240 148 244 205 262 218 C280 224 330 224 348 218 C366 205 370 148 358 102 C350 64 260 64 252 102 Z" fill="url(#nadiaHair)" />
+                <!-- Legs -->
+                <rect x="285" y="232" width="11" height="24" rx="5.5" fill="url(#skinTone2)" />
+                <rect x="314" y="232" width="11" height="24" rx="5.5" fill="url(#skinTone2)" />
+                <!-- Shoes -->
+                <ellipse cx="290" cy="257" rx="10" ry="6" fill="#a879ec" />
+                <ellipse cx="319" cy="257" rx="10" ry="6" fill="#a879ec" />
+
+                <!-- Dress -->
+                <path d="M282 162 L328 162 L348 234 C322 242 288 242 262 234 Z" fill="url(#lavDress)" />
+                <path d="M262 230 Q276 239 290 230 Q305 239 320 230 Q334 239 348 230" fill="none" stroke="#f6f0ff" stroke-width="4" stroke-linecap="round" />
+                <rect x="281" y="176" width="48" height="8" rx="4" fill="#ff9ec7" />
+                <path d="M305 180 C300 175 294 179 299 183 L305 188 L311 183 C316 179 310 175 305 180 Z" fill="#fff" />
+
+                <!-- Left Arm Holding Pastel Flower Bouquet -->
+                <path d="M284 168 C268 178 264 190 270 198" stroke="url(#skinTone2)" stroke-width="12" stroke-linecap="round" fill="none" />
+                <!-- Flower Bouquet -->
+                <g transform="translate(245, 168)">
+                  <polygon points="16,24 30,24 23,46" fill="#ffe1ee" stroke="#ff9dc7" stroke-width="1.5" />
+                  <circle cx="15" cy="18" r="6" fill="#ff8fc2" />
+                  <circle cx="24" cy="14" r="6.5" fill="#ffd2e6" />
+                  <circle cx="31" cy="20" r="6" fill="#cfa8ff" />
+                  <circle cx="15" cy="18" r="2.2" fill="#fff3b0" />
+                  <circle cx="24" cy="14" r="2.2" fill="#fff3b0" />
+                  <circle cx="31" cy="20" r="2.2" fill="#fff3b0" />
+                </g>
+
+                <!-- Right Arm Waving -->
+                <g class="arm-wave-right">
+                  <path d="M326 168 C346 162 358 146 354 135" stroke="url(#skinTone2)" stroke-width="12" stroke-linecap="round" fill="none" />
+                  <circle cx="354" cy="134" r="7" fill="url(#skinTone2)" />
+                </g>
+
+                <!-- Neck & Head -->
+                <rect x="298" y="148" width="14" height="16" rx="6" fill="url(#skinTone2)" />
+                <ellipse cx="305" cy="112" rx="44" ry="41" fill="url(#skinTone2)" />
+
+                <!-- Rosy Cheeks -->
+                <ellipse cx="278" cy="123" rx="8.5" ry="5" fill="#ff96ba" opacity="0.55" />
+                <ellipse cx="332" cy="123" rx="8.5" ry="5" fill="#ff96ba" opacity="0.55" />
+
+                <!-- Expressive Anime Eyes -->
+                <g class="eye-blink-delay">
+                  <ellipse cx="287" cy="113" rx="7.5" ry="9.5" fill="#2d1f44" />
+                  <ellipse cx="323" cy="113" rx="7.5" ry="9.5" fill="#2d1f44" />
+                  <circle cx="284.5" cy="109" r="3" fill="#fff" />
+                  <circle cx="320.5" cy="109" r="3" fill="#fff" />
+                  <circle cx="289.5" cy="117" r="1.5" fill="#e4d0ff" />
+                  <circle cx="325.5" cy="117" r="1.5" fill="#e4d0ff" />
+                  <path d="M278 106 Q287 101 295 106" stroke="#2d1f44" stroke-width="2.2" fill="none" stroke-linecap="round" />
+                  <path d="M315 106 Q323 101 332 106" stroke="#2d1f44" stroke-width="2.2" fill="none" stroke-linecap="round" />
+                </g>
+
+                <!-- Warm Smile -->
+                <path d="M298 128 Q305 135 312 128" stroke="#c95b7e" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+                <!-- Front Hair & Bangs -->
+                <path d="M260 105 C262 72 348 72 350 105 C339 87 323 86 312 100 C303 83 285 85 276 99 C269 89 264 95 260 105 Z" fill="url(#nadiaHair)" />
+                <path d="M261 98 C255 125 262 148 271 154 C268 135 268 115 272 102 Z" fill="url(#nadiaHair)" />
+                <path d="M349 98 C355 125 348 148 339 154 C342 135 342 115 338 102 Z" fill="url(#nadiaHair)" />
+
+                <!-- Cute Hair Bow -->
+                <g transform="translate(326, 76) rotate(16)">
+                  <path d="M0 6 C-9 0 -9 12 0 6 Z" fill="#ff9cc8" />
+                  <path d="M0 6 C9 0 9 12 0 6 Z" fill="#ff9cc8" />
+                  <circle cx="0" cy="6" r="3" fill="#fff0f6" />
+                </g>
+
+                <!-- Name Tag Pill -->
+                <rect x="278" y="268" width="54" height="18" rx="9" fill="#ffffff" opacity="0.88" />
+                <text x="305" y="281" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#7c4fb4">Nadia</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#letter" id="to-letter-btn" class="btn btn-primary">
+              <span>A little message for you 💌</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BIRTHDAY COUNTDOWN -->
+    <section id="countdown" class="section countdown-section">
+      <div class="container">
+        <div class="glass-card countdown-card reveal">
+          <p class="section-eyebrow">✨ Counting Every Magical Moment ✨</p>
+          <h2 class="section-title">Suman's Birthday Countdown</h2>
+          <p class="section-subtitle">7 December 2026 — A day that shines a little brighter because of you</p>
+
+          <div id="countdown-grid" class="countdown-grid" aria-live="polite">
+            <div class="time-box">
+              <span id="cd-days" class="time-value">00</span>
+              <span class="time-label">Days</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-hours" class="time-value">00</span>
+              <span class="time-label">Hours</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-minutes" class="time-value">00</span>
+              <span class="time-label">Minutes</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-seconds" class="time-value">00</span>
+              <span class="time-label">Seconds</span>
+            </div>
+          </div>
+
+          <!-- Celebration State (Shown on Dec 7, 2026 or after) -->
+          <div id="countdown-celebration" class="countdown-celebration hidden" aria-live="polite">
+            <div class="celebration-banner">
+              <span id="celebration-headline" class="celebration-headline">It's Suman's Special Day! 🎉</span>
+              <p id="celebration-subtext" class="celebration-subtext">
+                Happy 7 December, Suman! Wishing you a year overflowing with joy, gentle peace, and sparkling memories!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FRIENDSHIP MEMORIES SECTION -->
+    <section id="memories" class="section memories-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">🌸 Sweet Moments &amp; Warm Feelings 🌸</p>
+          <h2 class="section-title">Little Moments, Big Memories 💕</h2>
+          <p class="section-subtitle">A playful illustration of the warmth, laughter, and magic of true friendship.</p>
+        </div>
+
+        <!-- Two Cartoon Girls in a Different Cute Pose (Giggling & Sharing Stars Together) -->
+        <div class="memories-illustration-wrap glass-card reveal">
+          <div class="character-floating-hearts" aria-hidden="true">
+            <span class="ch-heart h1">💕</span>
+            <span class="ch-heart h2">✨</span>
+            <span class="ch-heart h4">🌷</span>
+          </div>
+          <svg class="chibi-scene chibi-memories" viewBox="0 0 420 230" role="img" aria-label="Two cute cartoon girls giggling together under floating stars and flowers">
+            <defs>
+              <linearGradient id="memSkin1" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffe7dc" />
+                <stop offset="100%" stop-color="#ffd2c2" />
+              </linearGradient>
+              <linearGradient id="memSkin2" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffe4d6" />
+                <stop offset="100%" stop-color="#ffcdb9" />
+              </linearGradient>
+              <linearGradient id="memSumanHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#6b3e4e" />
+                <stop offset="100%" stop-color="#452434" />
+              </linearGradient>
+              <linearGradient id="memNadiaHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4e3768" />
+                <stop offset="100%" stop-color="#2e1e45" />
+              </linearGradient>
+              <linearGradient id="memPinkDress" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffb3d1" />
+                <stop offset="100%" stop-color="#ff85b7" />
+              </linearGradient>
+              <linearGradient id="memLavDress" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#d7baff" />
+                <stop offset="100%" stop-color="#b188f5" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="210" cy="208" rx="135" ry="14" fill="#e6c4f5" opacity="0.45" />
+
+            <!-- Sparkle Arc -->
+            <path d="M125 65 Q210 22 295 65" stroke="#ff9dc8" stroke-width="2" stroke-dasharray="5 6" fill="none" opacity="0.7" />
+            <text x="210" y="42" text-anchor="middle" font-size="18">✨💕✨</text>
+
+            <!-- Suman Giggling Pose (Left, tilted slightly inward) -->
+            <g class="chibi-bob-left" transform="translate(10, 6)">
+              <path d="M108 82 C99 118 103 160 116 170 C130 174 176 174 188 170 C200 160 204 118 195 82 Z" fill="url(#memSumanHair)" />
+              <!-- Sitting/Cozy Dress -->
+              <path d="M125 138 L175 138 L192 195 C168 202 132 202 108 195 Z" fill="url(#memPinkDress)" />
+              <rect x="125" y="148" width="50" height="7" rx="3.5" fill="#d3b2ff" />
+              <!-- Hands Holding a Cute Star Cushion -->
+              <circle cx="132" cy="164" r="6.5" fill="url(#memSkin1)" />
+              <circle cx="170" cy="164" r="6.5" fill="url(#memSkin1)" />
+              <polygon points="151,148 156,158 167,159 159,166 161,177 151,171 141,177 143,166 135,159 146,158" fill="#ffe799" stroke="#ff9ac4" stroke-width="1.5" />
+
+              <!-- Head tilted happily -->
+              <g transform="rotate(6 151 98)">
+                <ellipse cx="151" cy="96" rx="39" ry="36" fill="url(#memSkin1)" />
+                <ellipse cx="127" cy="105" rx="7.5" ry="4.5" fill="#ff96ba" opacity="0.55" />
+                <ellipse cx="175" cy="105" rx="7.5" ry="4.5" fill="#ff96ba" opacity="0.55" />
+                <!-- Happy Laughing Curved Eyes -->
+                <path d="M130 96 Q137 88 144 96" stroke="#3a1d32" stroke-width="2.8" fill="none" stroke-linecap="round" />
+                <path d="M158 96 Q165 88 172 96" stroke="#3a1d32" stroke-width="2.8" fill="none" stroke-linecap="round" />
+                <!-- Happy Open Smile -->
+                <path d="M144 109 Q151 119 158 109 Z" fill="#ff7aa8" stroke="#c95b7e" stroke-width="1.5" />
+                <!-- Bangs -->
+                <path d="M112 90 C115 61 187 61 190 90 C180 76 168 74 160 86 C152 74 139 75 131 86 C123 76 117 80 112 90 Z" fill="url(#memSumanHair)" />
+                <!-- Cute Pink Hair Clip -->
+                <rect x="168" y="75" width="12" height="5" rx="2.5" fill="#ff96c5" transform="rotate(18 174 77)" />
+              </g>
+            </g>
+
+            <!-- Nadia Cheerful Pose (Right, leaning in with a flower) -->
+            <g class="chibi-bob-right" transform="translate(-10, 6)">
+              <path d="M225 82 C216 118 220 160 233 170 C247 174 293 174 305 170 C317 160 321 118 312 82 Z" fill="url(#memNadiaHair)" />
+              <path d="M245 138 L295 138 L312 195 C288 202 252 202 228 195 Z" fill="url(#memLavDress)" />
+              <rect x="245" y="148" width="50" height="7" rx="3.5" fill="#ffa3cc" />
+              <!-- Hand holding a cute pastel flower -->
+              <circle cx="242" cy="162" r="6.5" fill="url(#memSkin2)" />
+              <line x1="242" y1="162" x2="233" y2="144" stroke="#8fd1a6" stroke-width="3" stroke-linecap="round" />
+              <circle cx="232" cy="140" r="6" fill="#ffb3d5" />
+              <circle cx="232" cy="140" r="2.3" fill="#fff5b8" />
+
+              <!-- Head tilted happily -->
+              <g transform="rotate(-6 270 98)">
+                <ellipse cx="270" cy="96" rx="39" ry="36" fill="url(#memSkin2)" />
+                <ellipse cx="246" cy="105" rx="7.5" ry="4.5" fill="#ff96ba" opacity="0.55" />
+                <ellipse cx="294" cy="105" rx="7.5" ry="4.5" fill="#ff96ba" opacity="0.55" />
+                <!-- Happy Laughing Curved Eyes -->
+                <path d="M249 96 Q256 88 263 96" stroke="#2d1f44" stroke-width="2.8" fill="none" stroke-linecap="round" />
+                <path d="M277 96 Q284 88 291 96" stroke="#2d1f44" stroke-width="2.8" fill="none" stroke-linecap="round" />
+                <path d="M263 110 Q270 116 277 110" stroke="#c95b7e" stroke-width="2.5" fill="none" stroke-linecap="round" />
+                <!-- Bangs -->
+                <path d="M231 90 C234 61 306 61 309 90 C298 76 286 75 277 86 C269 74 256 75 248 86 C240 77 235 81 231 90 Z" fill="url(#memNadiaHair)" />
+                <!-- Cute Lavender Ribbon -->
+                <circle cx="242" cy="76" r="5" fill="#d9b8ff" />
+                <circle cx="242" cy="76" r="2" fill="#fff" />
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 4 Animated Memory Cards -->
+        <div class="memories-grid">
+          <article class="memory-card glass-card reveal">
+            <div class="memory-icon" aria-hidden="true">😂💗</div>
+            <h3>Laughing Together</h3>
+            <p>Those silly, unstoppable giggles over the smallest things that turn an ordinary day into pure sunshine.</p>
+          </article>
+
+          <article class="memory-card glass-card reveal">
+            <div class="memory-icon" aria-hidden="true">💬🌙</div>
+            <h3>Endless Conversations</h3>
+            <p>Hours that fly by like minutes, talking about dreams, random thoughts, and everything in between.</p>
+          </article>
+
+          <article class="memory-card glass-card reveal">
+            <div class="memory-icon" aria-hidden="true">🌷✨</div>
+            <h3>Little Happy Moments</h3>
+            <p>Gentle smiles, kind words, and tiny everyday joys that quietly become the brightest keepsakes of the heart.</p>
+          </article>
+
+          <article class="memory-card glass-card reveal">
+            <div class="memory-icon" aria-hidden="true">👑💜</div>
+            <h3>A Friendship to Treasure</h3>
+            <p>A bond built on warmth, care, and sincerity—the kind of friendship that stays glowing through every season.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HEARTFELT BIRTHDAY LETTER -->
+    <section id="letter" class="section letter-section">
+      <div class="container">
+        <div class="letter-card glass-card reveal">
+          <div class="letter-wax-header" aria-hidden="true">
+            <span class="letter-line"></span>
+            <span class="letter-seal">💌</span>
+            <span class="letter-line"></span>
+          </div>
+
+          <p class="section-eyebrow">Written From The Heart</p>
+          <h2 class="section-title">A Birthday Letter for You, Suman</h2>
+
+          <div class="letter-body">
+            <p class="letter-salutation">Dearest Suman,</p>
+
+            <p>
+              Happy Birthday! On this special 7th of December, I wanted to pause and celebrate the wonderful person you are.
+              Having you as a friend brings so much warmth, light, and comfort into the world around you, and today is all about reminding you how deeply you are appreciated.
+            </p>
+
+            <p>
+              <strong>You deserve all the happiness in the world</strong>—not just today, but on every quiet morning and every bright milestone ahead of you.
+              <strong>May your life be full of beautiful surprises</strong>, gentle mornings, peaceful nights, and moments that make your heart feel completely full.
+            </p>
+
+            <p>
+              Whatever path you walk next, please <strong>never stop smiling and believing in yourself</strong>. You have a rare kind of grace and kindness that makes people feel seen and cared for just by being near you.
+              <strong>I hope your dreams come true</strong> in ways even more magical than you have imagined.
+            </p>
+
+            <p>
+              <strong>Thank you for being such a special person</strong>—for your sweetness, your laughter, and the genuine goodness you carry in your heart. I am so grateful for our friendship and so lucky to celebrate you today.
+            </p>
+
+            <p class="letter-closing">
+              Wishing you the sweetest, brightest, happiest birthday ever! 🌸💗
+            </p>
+          </div>
+
+          <div class="letter-signature">
+            <span>With all my love,</span>
+            <strong>Nadia Abbas 💕</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. INTERACTIVE BIRTHDAY WISHES -->
+    <section id="wishes" class="section wishes-section">
+      <div class="container">
+        <div class="glass-card wishes-card reveal">
+          <p class="section-eyebrow">💖 Tap, Play &amp; Feel The Love 💖</p>
+          <h2 class="section-title">Interactive Birthday Wishes</h2>
+          <p class="section-subtitle">Click the floating hearts below, send yourself extra birthday love, or unlock Nadia's secret surprise!</p>
+
+          <!-- Clickable Floating Hearts Playground -->
+          <div class="interactive-hearts-garden" aria-label="Clickable floating hearts">
+            <button class="float-heart-btn fh-1" type="button" data-heart-msg="You make the world softer and brighter, Suman! 💗" aria-label="Click floating heart 1">💗</button>
+            <button class="float-heart-btn fh-2" type="button" data-heart-msg="Sending you a pocket full of starlight and smiles! ✨" aria-label="Click floating heart 2">💖</button>
+            <button class="float-heart-btn fh-3" type="button" data-heart-msg="May every wish in your heart bloom beautifully! 🌸" aria-label="Click floating heart 3">💜</button>
+            <button class="float-heart-btn fh-4" type="button" data-heart-msg="Forever cheering for your happiness and dreams! 🌟" aria-label="Click floating heart 4">💕</button>
+            <button class="float-heart-btn fh-5" type="button" data-heart-msg="7 December belongs to the sweetest soul! 🎂" aria-label="Click floating heart 5">💝</button>
+            <button class="float-heart-btn fh-6" type="button" data-heart-msg="Virtual hugs & endless warmth from Nadia! 🫂" aria-label="Click floating heart 6">🩷</button>
+          </div>
+
+          <p class="love-counter-pill">
+            Hearts Popped: <strong id="love-counter">0</strong> 💗
+          </p>
+
+          <!-- Dynamic Wish Display Box -->
+          <div id="wish-display" class="wish-display" aria-live="polite">
+            <p id="wish-text">Tap a floating heart or press "Send You More Love 💖" to reveal a birthday wish!</p>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="wishes-actions">
+            <button id="more-love-btn" class="btn btn-primary" type="button">
+              <span>Send You More Love 💖</span>
+            </button>
+            <button id="secret-msg-btn" class="btn btn-secondary" type="button" aria-expanded="false" aria-controls="secret-message-box">
+              <span>Click for a Secret Message ✨</span>
+            </button>
+          </div>
+
+          <!-- Hidden Secret Message Reveal -->
+          <div id="secret-message-box" class="secret-message-box hidden" aria-live="polite">
+            <div class="secret-inner">
+              <span class="secret-badge">✨ Secret Note from Nadia Abbas ✨</span>
+              <p>
+                "No matter how many birthdays pass or how busy life gets, you will always have a friend who genuinely prays for your smile, celebrates your wins, and treasures you from the heart. Happy Birthday, Suman — never forget how loved you are! 💗"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BIRTHDAY CAKE SECTION -->
+    <section id="cake" class="section cake-section">
+      <div class="container">
+        <div class="glass-card cake-card reveal">
+          <p class="section-eyebrow">🕯️ Close Your Eyes &amp; Make a Wish 🕯️</p>
+          <h2 class="section-title">Suman's Birthday Cake</h2>
+          <p class="section-subtitle">Make your sweetest wish for the year ahead, then blow out the glowing candles!</p>
+
+          <!-- Animated Pastel Birthday Cake -->
+          <div id="birthday-cake" class="cake-stage" role="img" aria-label="Animated pastel birthday cake with five glowing candles">
+            <div class="candles-row">
+              <div class="candle c1">
+                <div class="flame-wrap">
+                  <div class="flame-glow"></div>
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="wick"></div>
+                <div class="candle-body"></div>
+              </div>
+              <div class="candle c2">
+                <div class="flame-wrap">
+                  <div class="flame-glow"></div>
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="wick"></div>
+                <div class="candle-body"></div>
+              </div>
+              <div class="candle c3">
+                <div class="flame-wrap">
+                  <div class="flame-glow"></div>
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="wick"></div>
+                <div class="candle-body"></div>
+              </div>
+              <div class="candle c4">
+                <div class="flame-wrap">
+                  <div class="flame-glow"></div>
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="wick"></div>
+                <div class="candle-body"></div>
+              </div>
+              <div class="candle c5">
+                <div class="flame-wrap">
+                  <div class="flame-glow"></div>
+                  <div class="flame"></div>
+                  <div class="smoke"></div>
+                </div>
+                <div class="wick"></div>
+                <div class="candle-body"></div>
+              </div>
+            </div>
+
+            <div class="cake-tier-top">
+              <div class="icing-drips">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="cake-sprinkles" aria-hidden="true">🍓 ✨ 🌸</div>
+            </div>
+
+            <div class="cake-tier-bottom">
+              <div class="icing-drips bottom-drips">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="cake-tag">Suman 💗</div>
+            </div>
+
+            <div class="cake-plate"></div>
+          </div>
+
+          <div class="cake-actions">
+            <button id="blow-candles-btn" class="btn btn-primary btn-glow" type="button">
+              <span>Make a Wish &amp; Blow the Candles 🎂</span>
+            </button>
+          </div>
+
+          <div id="wish-granted-msg" class="wish-granted-msg hidden" aria-live="polite">
+            <p class="wish-granted-title">✨ Your Wish Is On Its Way to Coming True! ✨</p>
+            <p class="wish-granted-text">May this new year of your life wrap you in endless joy, gentle blessings, and dreams fulfilled, Suman! 🎂💖</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FINAL SECTION -->
+    <section id="final" class="section final-section">
+      <div class="container">
+        <div class="glass-card final-card reveal">
+          <div class="character-stage final-stage">
+            <div class="character-aura" aria-hidden="true"></div>
+            <div class="character-floating-hearts" aria-hidden="true">
+              <span class="ch-heart h1">💗</span>
+              <span class="ch-heart h2">💖</span>
+              <span class="ch-heart h3">💜</span>
+              <span class="ch-heart h4">✨</span>
+              <span class="ch-heart h5">🌸</span>
+            </div>
+
+            <!-- Two Cartoon Girls Hugging -->
+            <svg class="chibi-scene chibi-hug" viewBox="0 0 380 260" role="img" aria-label="Cute cartoon illustrations of Suman and Nadia hugging warmly with floating hearts">
+              <defs>
+                <linearGradient id="hugSkin1" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffe7dc" />
+                  <stop offset="100%" stop-color="#ffd2c2" />
+                </linearGradient>
+                <linearGradient id="hugSkin2" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffe4d6" />
+                  <stop offset="100%" stop-color="#ffcdb9" />
+                </linearGradient>
+                <linearGradient id="hugSumanHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6b3e4e" />
+                  <stop offset="100%" stop-color="#452434" />
+                </linearGradient>
+                <linearGradient id="hugNadiaHair" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4e3768" />
+                  <stop offset="100%" stop-color="#2e1e45" />
+                </linearGradient>
+                <linearGradient id="hugPinkDress" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffb3d1" />
+                  <stop offset="100%" stop-color="#ff85b7" />
+                </linearGradient>
+                <linearGradient id="hugLavDress" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#d7baff" />
+                  <stop offset="100%" stop-color="#b188f5" />
+                </linearGradient>
+                <linearGradient id="hugGoldCrown" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ffe89c" />
+                  <stop offset="100%" stop-color="#f7b754" />
+                </linearGradient>
+                <filter id="hugShadow" x="-15%" y="-15%" width="130%" height="130%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#9e62a8" flood-opacity="0.2" />
+                </filter>
+              </defs>
+
+              <!-- Ground Shadow -->
+              <ellipse cx="190" cy="240" rx="108" ry="13" fill="#e6b8e0" opacity="0.48" />
+
+              <!-- Rising Big Heart Above Hug -->
+              <g class="pulse-center-heart">
+                <path d="M190 42 C190 30 171 27 171 42 C171 55 190 67 190 67 C190 67 209 55 209 42 C209 27 190 30 190 42 Z" fill="#ff74b5" />
+                <path d="M180 37 a3.5 3.5 0 0 1 5 0" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.85" />
+              </g>
+
+              <g class="hug-gentle-sway" filter="url(#hugShadow)">
+                <!-- SUMAN (Left Girl Leaning Right into Hug) -->
+                <g>
+                  <path d="M104 96 C94 134 98 182 112 194 C126 198 164 198 176 194 L182 105 Z" fill="url(#hugSumanHair)" />
+                  <!-- Legs -->
+                  <rect x="132" y="212" width="11" height="22" rx="5.5" fill="url(#hugSkin1)" />
+                  <rect x="155" y="212" width="11" height="22" rx="5.5" fill="url(#hugSkin1)" />
+                  <ellipse cx="137" cy="235" rx="9.5" ry="5.5" fill="#ff7eb6" />
+                  <ellipse cx="160" cy="235" rx="9.5" ry="5.5" fill="#ff7eb6" />
+                  <!-- Pink Dress -->
+                  <path d="M126 148 L172 148 L184 214 C162 220 132 220 112 214 Z" fill="url(#hugPinkDress)" />
+                  <!-- Suman Head -->
+                  <g transform="rotate(8 148 102)">
+                    <ellipse cx="148" cy="102" rx="40" ry="37" fill="url(#hugSkin1)" />
+                    <ellipse cx="125" cy="112" rx="8" ry="4.5" fill="#ff96ba" opacity="0.58" />
+                    <ellipse cx="171" cy="112" rx="8" ry="4.5" fill="#ff96ba" opacity="0.58" />
+                    <!-- Cozy Happy Closed Eyes -->
+                    <path d="M129 102 Q136 95 143 102" stroke="#3a1d32" stroke-width="2.6" fill="none" stroke-linecap="round" />
+                    <path d="M155 102 Q162 95 169 102" stroke="#3a1d32" stroke-width="2.6" fill="none" stroke-linecap="round" />
+                    <path d="M143 116 Q150 122 157 116" stroke="#c95b7e" stroke-width="2.4" fill="none" stroke-linecap="round" />
+                    <!-- Bangs -->
+                    <path d="M108 96 C111 66 185 66 188 96 C178 82 164 80 156 92 C148 80 135 81 127 92 C119 82 113 86 108 96 Z" fill="url(#hugSumanHair)" />
+                    <!-- Mini Crown -->
+                    <g transform="translate(132, 50)">
+                      <path d="M2 18 L0 5 L9 11 L15 0 L21 11 L30 5 L28 18 Z" fill="url(#hugGoldCrown)" stroke="#fff7d6" stroke-width="1.3" stroke-linejoin="round" />
+                    </g>
+                  </g>
+                </g>
+
+                <!-- NADIA (Right Girl Leaning Left into Hug) -->
+                <g>
+                  <path d="M198 105 L204 194 C216 198 254 198 268 194 C282 182 286 134 276 96 Z" fill="url(#hugNadiaHair)" />
+                  <!-- Legs -->
+                  <rect x="214" y="212" width="11" height="22" rx="5.5" fill="url(#hugSkin2)" />
+                  <rect x="237" y="212" width="11" height="22" rx="5.5" fill="url(#hugSkin2)" />
+                  <ellipse cx="219" cy="235" rx="9.5" ry="5.5" fill="#a879ec" />
+                  <ellipse cx="242" cy="235" rx="9.5" ry="5.5" fill="#a879ec" />
+                  <!-- Lavender Dress -->
+                  <path d="M208 148 L254 148 L268 214 C248 220 218 220 196 214 Z" fill="url(#hugLavDress)" />
+                  <!-- Nadia Head -->
+                  <g transform="rotate(-8 232 102)">
+                    <ellipse cx="232" cy="102" rx="40" ry="37" fill="url(#hugSkin2)" />
+                    <ellipse cx="209" cy="112" rx="8" ry="4.5" fill="#ff96ba" opacity="0.58" />
+                    <ellipse cx="255" cy="112" rx="8" ry="4.5" fill="#ff96ba" opacity="0.58" />
+                    <!-- Cozy Happy Closed Eyes -->
+                    <path d="M211 102 Q218 95 225 102" stroke="#2d1f44" stroke-width="2.6" fill="none" stroke-linecap="round" />
+                    <path d="M237 102 Q244 95 251 102" stroke="#2d1f44" stroke-width="2.6" fill="none" stroke-linecap="round" />
+                    <path d="M223 116 Q230 122 237 116" stroke="#c95b7e" stroke-width="2.4" fill="none" stroke-linecap="round" />
+                    <!-- Bangs -->
+                    <path d="M192 96 C195 66 269 66 272 96 C262 82 248 80 240 92 C232 80 219 81 211 92 C203 82 197 86 192 96 Z" fill="url(#hugNadiaHair)" />
+                    <!-- Hair Bow -->
+                    <g transform="translate(250, 72) rotate(14)">
+                      <path d="M0 5 C-8 0 -8 10 0 5 Z" fill="#ff9cc8" />
+                      <path d="M0 5 C8 0 8 10 0 5 Z" fill="#ff9cc8" />
+                      <circle cx="0" cy="5" r="2.6" fill="#fff0f6" />
+                    </g>
+                  </g>
+                </g>
+
+                <!-- Hugging Arms Wrapped Warmly Around Each Other -->
+                <path d="M126 164 C148 186 198 184 226 166" stroke="url(#hugSkin1)" stroke-width="11" stroke-linecap="round" fill="none" />
+                <circle cx="228" cy="165" r="6" fill="url(#hugSkin1)" />
+                <path d="M254 164 C232 186 182 184 154 166" stroke="url(#hugSkin2)" stroke-width="11" stroke-linecap="round" fill="none" />
+                <circle cx="152" cy="165" r="6" fill="url(#hugSkin2)" />
+              </g>
+            </svg>
+          </div>
+
+          <h2 class="final-heading">Happy Birthday Once Again, Suman! 💗</h2>
+          <p class="final-signature">With love, Nadia Abbas.</p>
+
+          <div class="final-actions">
+            <button id="celebrate-again-btn" class="btn btn-primary" type="button">
+              <span>Shower More Confetti 🎊</span>
+            </button>
+            <a href="#hero" class="btn btn-secondary">
+              <span>Back to Top ✨</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Made with warmth, sparkles &amp; friendship for Suman's 7 December Birthday • From Nadia Abbas 💗</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
